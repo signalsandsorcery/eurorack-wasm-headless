@@ -39,6 +39,8 @@
 
 # Build directory
 build
+build-wasm/
+dist-web/
 
 # BETA Layout variants
 *_beta.sch
