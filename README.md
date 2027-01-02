@@ -1,3 +1,7 @@
+> **This is a fork of [pichenettes/eurorack](https://github.com/pichenettes/eurorack) that adds a headless WebAssembly build** of
+> some of its MIT-licensed sound code for AudioWorklet hosts. It is not affiliated with or endorsed by Mutable Instruments. What it
+> contains and how to build it: [wasm/README.md](wasm/README.md). Everything below is the original project's README.
+
 Mutable Instruments' Eurorack Modules.
 
 * [Beads](http://mutable-instruments.net/modules/beads): Texture synthesizer (1).
